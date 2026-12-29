@@ -1,0 +1,14 @@
+{
+  "name": "benchgecko",
+  "version": "1.0.0",
+  "description": "BenchGecko's MCP server: AI model prices per provider, benchmark results with their sources and BenchGecko's own model tests. Read-only, no key, no account.",
+  "author": { "name": "BenchGecko", "url": "https://benchgecko.ai" },
+  "logo": "https://benchgecko.ai/icon-512.png",
+  "homepage": "https://benchgecko.ai/api-docs#mcp",
+  "repository": "https://github.com/BenchGecko/benchgecko-mcp",
+  "license": "MIT",
+  "keywords": ["ai-models", "llm-pricing", "benchmarks", "mcp"],
+  "mcpServers": {
+    "benchgecko": { "url": "https://benchgecko.ai/api/mcp" }
+  }
+}
