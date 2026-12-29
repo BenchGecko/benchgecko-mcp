@@ -4,6 +4,12 @@ A small local bridge to BenchGecko's hosted MCP server. It runs on your machine 
 
 Read-only · no API key · no account. Needs Node.js 18 or newer, and git: `npx` asks git for the latest version on GitHub.
 
+## Try it on Glama
+
+[![BenchGecko/benchgecko-mcp MCP server](https://glama.ai/mcp/servers/BenchGecko/benchgecko-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BenchGecko/benchgecko-mcp)
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/BenchGecko/benchgecko-mcp): browse its tools, check its quality score, or test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install anything.
+
 ## Install
 
 ### Claude Desktop
