@@ -27,6 +27,21 @@ Add this to `claude_desktop_config.json` (macOS: `~/Library/Application Support/
 claude mcp add benchgecko -- npx -y github:BenchGecko/benchgecko-mcp
 ```
 
+### Claude Code plugin
+
+Connects Claude Code to the hosted server, nothing runs on your machine:
+
+```
+/plugin marketplace add BenchGecko/benchgecko-mcp
+/plugin install benchgecko@benchgecko
+```
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/BenchGecko/benchgecko-mcp
+```
+
 ### Cursor
 
 Add this to `~/.cursor/mcp.json` (every project) or `.cursor/mcp.json` (one project):

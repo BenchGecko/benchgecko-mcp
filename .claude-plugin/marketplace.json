@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "benchgecko",
+  "description": "BenchGecko for Claude Code: AI model prices per provider, benchmark results with their sources and BenchGecko's own model tests.",
+  "owner": { "name": "BenchGecko" },
+  "plugins": [
+    {
+      "name": "benchgecko",
+      "description": "BenchGecko's MCP server: AI model prices per provider, benchmark results with their sources and BenchGecko's own model tests. Read-only, no key, no account.",
+      "category": "data",
+      "source": "./plugin",
+      "homepage": "https://benchgecko.ai/api-docs#mcp"
+    }
+  ]
+}

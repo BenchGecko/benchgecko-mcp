@@ -1,0 +1,6 @@
+{
+  "benchgecko": {
+    "type": "http",
+    "url": "https://benchgecko.ai/api/mcp"
+  }
+}

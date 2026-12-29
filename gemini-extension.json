@@ -1,0 +1,10 @@
+{
+  "name": "benchgecko",
+  "version": "1.0.0",
+  "description": "BenchGecko's MCP server: AI model prices per provider, benchmark results with their sources and BenchGecko's own model tests. Read-only, no key.",
+  "mcpServers": {
+    "benchgecko": {
+      "httpUrl": "https://benchgecko.ai/api/mcp"
+    }
+  }
+}
